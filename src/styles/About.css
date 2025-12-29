@@ -1,0 +1,35 @@
+.about {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.aboutTop {
+  width: 100%;
+  height: 300px;
+  background-image: url("../assets/bg.jpeg");
+  background-position: center;
+  background-size: cover;
+}
+
+.aboutBottom {
+  text-align: center;
+}
+
+.aboutBottom h1 {
+  font-size: 50px;
+ 
+}
+
+.aboutBottom p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+.highlight {
+  font-size: 25px;
+  font-weight: bold;
+  color: #ff6f61;
+  margin-top: 25px;
+}
+
